@@ -1,0 +1,32 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Renders, shots, and references
+out/
+shots/
+refs/
+
+# Assets (audio, characters, props, sets, hdri)
+assets/
+
+# Episode scripts, storyboards, VO, and TTS files
+naskah_cerita.md
+storyboard_*.md
+tts_*.txt
+vo_*.txt
+vo_*.md
+
+# Episode-specific & channel-specific helper scripts
+tools/build_ep07_assets.py
+tools/build_ep07_shots.py
+tools/generate_ep06_sfx.py
+tools/build_youtube_avatar.py
+tools/build_youtube_banner.py
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
